@@ -10,7 +10,7 @@ pydantic_settings==2.15.0
 structlog==26.1.0
 orjson==3.11.9
 uvloop==0.22.1
-SQLAlchemy==2.0.52
+SQLAlchemy==2.1.9
 alembic==1.19.1
 aiosqlite==0.22.1
 asyncclick==8.4.2.1
